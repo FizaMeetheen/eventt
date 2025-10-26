@@ -1,0 +1,78 @@
+*{
+    font-family: "Outfit", sans-serif;
+}
+.logo{
+     font-family: "Satisfy", cursive;
+     font-weight: 900;
+}
+.carousel-img{
+    height: 100vh;
+    object-fit: cover;
+}
+
+.carousel-overlay {
+    background-color: rgba(52, 51, 51, 0.182); /* 50% dark overlay */
+    z-index: 1;
+}
+
+.carousel-overlay-global {
+    z-index: 2;
+    color: rgb(5, 5, 5);
+}
+
+#contactBtn {
+    background-color: rgb(43, 42, 42);
+    color: white;
+}
+
+#contactBtn:hover {
+    color: rgb(43, 42, 42);
+    background-color: white;
+    border: 1px solid rgb(43, 42, 42);
+}
+
+.title{
+    font-size: 2rem;
+}
+
+.para{
+    font-size: 4rem;
+    font-weight: 400;
+}
+
+@media screen and (max-width:768px) {
+    #navbarSupportedContent{
+        background-color: rgba(186, 178, 178, 0.723);
+    }
+
+    .title {
+        font-size: 1rem;
+        font-weight: 500;
+    }
+
+    .para{
+        font-size: 2rem;
+        font-weight: 600;
+    }
+      #contactBtn {
+        font-size: 1rem;
+        padding: 10px 30px;
+    }
+    
+}
+
+.card-text{
+    opacity: 0;
+}
+
+.card-text:hover{
+    opacity: 1;
+    transition: opacity 0.3s ease;
+
+}
+
+.card-body:hover{
+    background-color: rgba(0, 0, 0, 0.475); 
+    color:white;
+
+}
